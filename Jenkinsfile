@@ -62,4 +62,5 @@ pipeline {
 	always {
 	    echo 'Pipeline execution finished.'
 	}
+    }
 }
